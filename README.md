@@ -21,5 +21,6 @@ To update, ask it to install again.
 | `/discuss` | Keeps the conversation going with read-only actions only. | — |
 | `/go` | Ends the discussion and lets the agent act on what was agreed. | — |
 | `/name-chat` | Suggests names for the current conversation. | `-n` |
+| `/nice` | Praises the agent for good work. | `--level` |
 
 Each shortcut's file explains its flags.
