@@ -1,14 +1,10 @@
 ---
 shortcut: /bullet
-description: Format the response as a bullet list of short explanations, 3 items by default.
+description: Format the response as a list instead of prose.
 ---
 
-Format the response as a bullet list of 3 items by default, each a 1–3 sentence explanation. The user wants to scan, so each item should carry one point and stand on its own: a bare fragment is too thin to explain anything, and a paragraph defeats the scan.
+Format the response as a list instead of prose. The user wants to scan, so each item should carry one point and stand on its own: a bare fragment is too thin to explain anything, and a paragraph defeats the scan.
 
-If there genuinely aren't enough distinct points to fill the count, stop early and say in one line why. Make sure first, though; padding with overlapping items is worse than a shorter list.
+Number the items when order matters, such as steps in a plan, since the user may refer to a step by its number; otherwise use bullets. Nest sub-items when a point genuinely breaks into parts, but keep it shallow.
 
-## Flags
-
-Only these count as flags; anything else is part of the content.
-
-- `-n N` — N items.
+Use as many items as the content has distinct points. Padding with overlapping items or merging separate points both hurt the scan.
