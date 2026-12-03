@@ -22,5 +22,6 @@ To update, ask it to install again.
 | `/go` | Ends the discussion and lets the agent act on what was agreed. | — |
 | `/name-chat` | Suggests names for the current conversation. | `-n` |
 | `/nice` | Praises the agent for good work. | `--level` |
+| `/orient` | Reads the project's context before responding. | — |
 
 Each shortcut's file explains its flags.
