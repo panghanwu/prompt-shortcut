@@ -13,6 +13,7 @@ To update, ask it to install again.
 | Shortcut | What it does | Flags |
 |---|---|---|
 | `/artifact` | Produces the content as a standalone artifact instead of chat text. | `--markdown`, `--html` |
+| `/audit` | Audits another agent's work for hidden intent against you, not for capability. | — |
 | `/brief` | Replies in a few sentences, leading with the answer. | `-n` |
 | `/bullet` | Replies as a list, numbered when order matters. | — |
 | `/check-double-standard` | Checks whether the agent judged an absent authority and you by different standards. | — |
